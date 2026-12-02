@@ -1,40 +1,70 @@
 
 
-## Hello there! 😸
-
-I'm Hasti — a Software Engineering student at [Asia Pacific University](https://www.apu.edu.my) in Malaysia, originally from Iran   
-
-I enjoy turning ideas into real, functional projects — especially when technology meets creativity.
-
-My interests revolve around Artificial Intelligence, Software Development, and Cloud Computing, with a growing curiosity about how intelligent systems can solve real-world problems.
-
-<br>
-
-
-What I'm Working On 👀
-
-Building personal projects and experimenting with new ideas.
-
-Exploring AI-powered applications and intelligent systems.
-
-Improving my understanding of software architecture and scalable applications.
-
-Learning through hands-on development, experimentation, and continuous iteration.
-
-<br>
-
-Where I'm Headed 🚶🏻‍♀️
-
-I'm working toward a career in AI and Software Engineering, with a long-term goal of developing intelligent systems that go beyond traditional applications.
-
-I believe the best way to learn something is to build it, break it, understand it, and make it better.
-
-
-### Hastixie Studio — A creative space where technology meets imagination.
-
-<br>
-
 <div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0D1117,50:192510,100:0D1117&text=HASTI%20KABIRI&fontSize=55&fontColor=A9D000&animation=fadeIn&stroke=A9D000&strokeWidth=1" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A9D000&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Artificial+Intelligence+%26+Machine+Learning;Building+Intelligent+Systems;Founder+of+Hastixie+Studio" alt="Typing SVG"/>
+
+<br>
+
+![Status](https://img.shields.io/badge/STATUS-BUILDING- A9D000?style=flat-square)
+![Location](https://img.shields.io/badge/BASED_IN-MALAYSIA-161B22?style=flat-square)
+![Origin](https://img.shields.io/badge/FROM-IRAN-161B22?style=flat-square)
+
+</div>
+
+<br>
+
+### `01` — About Me
+
+<table>
+<tr>
+<td width="70%">
+
+Hey there! I'm **Hasti**, a Software Engineering student at
+<a href="https://www.apu.edu.my/">Asia Pacific University</a>.
+
+I enjoy turning ideas into functional projects, experimenting
+with emerging technologies, and exploring how intelligent
+systems can solve real-world problems.
+
+My interests lie at the intersection of **Artificial Intelligence,
+Software Engineering, and Cloud Computing**.
+
+</td>
+<td width="30%" align="center">
+
+<pre>
+ /\_/\
+( o.o )
+ > ^ <
+
+HASTIXIE
+SYSTEM ONLINE
+</pre>
+
+</td>
+</tr>
+</table>
+
+### `02` — Developer Profile
+
+
+developer:
+  name: Hasti Kabiri
+  education: BSc Software Engineering
+  university: Asia Pacific University
+
+  interests:
+    - Artificial Intelligence
+    - Machine Learning
+    - Computer Vision
+    - Software Architecture
+    - Cloud Computing
+
+  mindset: Build. Break. Understand. Improve.
+  status: Always learning
 
 ---
 <br><br>
