@@ -74,8 +74,6 @@ SYSTEM ONLINE
 <!--
 PENDING PROJECTS — DEPLOYMENT LINKS TO BE ADDED
 
-- devops-micro-internship-interviews
-- devops-micro-internship-pravinmishra
 - flutter-sports-management
 - Personal-blog
 - POI
@@ -85,8 +83,7 @@ PENDING PROJECTS — DEPLOYMENT LINKS TO BE ADDED
 - SmartCard
 - Snake-python
 - todo-app
-- Ultimate-Agentic-DevOps-with-Claude-Code
-- University-Coursework
+
 
 -->
 
