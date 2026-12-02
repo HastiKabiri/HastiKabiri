@@ -66,9 +66,10 @@ SYSTEM ONLINE
 
 | Project | Description | Live Demo |
 | --- | --- | --- |
-| [UniLife Student Helper](https://github.com/HastiKabiri/UniLife-StudentHelper-Website) | Student workspace for tracking habits, planning assignments, timing focus sessions, and saving lecture notes. | [↗ Launch](https://unihelper-unilife.vercel.app/) |
-| [DayFlow](https://github.com/HastiKabiri/Calendar-Website) | Monthly calendar and daily notebook with customizable themes. | [↗ Launch](https://vibecoding-calendar-website.vercel.app/) |
-| [Study Timer](https://github.com/HastiKabiri/study-timer) | Browser-based study timer with subject tracking, session history, and activity charts. | [↗ Launch](https://study-timer-gray.vercel.app/) |
+| [DayFlow](https://github.com/HastiKabiri/Calendar-Website) | DayFlow — A responsive monthly calendar and daily-notes web app with five themes, editable tables, and image attachments. | [↗ Launch](<https://vibecoding-calendar-website-cgue4q819-hasti-intern.vercel.app/>) |
+| [Study Timer](https://github.com/HastiKabiri/study-timer) | A simple study timer web app with session tracking, study history, charts, and dark mode. | [↗ Launch](<https://study-timer-gray.vercel.app/>) |
+| [UniLife AI Helper](https://github.com/HastiKabiri/UniLife-AI-Helper) | An AI-powered student companion application built using AWS PartyRock and Generative AI to optimize academic workflows and student productivity. | [↗ Launch](<https://partyrock.aws/u/HastiKabiri/4AxXkq_-h/UniLife>) |
+| [UniLife Student Helper](https://github.com/HastiKabiri/UniLife-StudentHelper-Website) | A smart student companion helper application designed to enhance university life and academic organization. | [↗ Launch](<https://unihelper-unilife.vercel.app>) |
 
 <!--
 PENDING PROJECTS — DEPLOYMENT LINKS TO BE ADDED
@@ -85,7 +86,6 @@ PENDING PROJECTS — DEPLOYMENT LINKS TO BE ADDED
 - Snake-python
 - todo-app
 - Ultimate-Agentic-DevOps-with-Claude-Code
-- UniLife-AI-Helper
 - University-Coursework
 
 -->
