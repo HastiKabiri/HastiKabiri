@@ -8,9 +8,9 @@
 
 <br>
 
-![Status](https://img.shields.io/badge/STATUS-BUILDING- A9D000?style=flat-square)
-![Location](https://img.shields.io/badge/BASED_IN-MALAYSIA-161B22?style=flat-square)
-![Origin](https://img.shields.io/badge/FROM-IRAN-161B22?style=flat-square)
+<img src="https://img.shields.io/badge/STATUS-BUILDING-A9D000?style=flat-square" alt="Status"/>
+<img src="https://img.shields.io/badge/BASED_IN-MALAYSIA-161B22?style=flat-square" alt="Location"/>
+<img src="https://img.shields.io/badge/FROM-IRAN-161B22?style=flat-square" alt="Origin"/>
 
 </div>
 
