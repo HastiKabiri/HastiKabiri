@@ -62,6 +62,29 @@ SYSTEM ONLINE
   status: Always learning  
 
 
+### `03` — Live Projects
+
+| Project | Description | Live Demo |
+| --- | --- | --- |
+| [UniLife Student Helper](https://github.com/HastiKabiri/UniLife-StudentHelper-Website) | Student workspace for tracking habits, planning assignments, timing focus sessions, and saving lecture notes. | [↗ Launch](https://unihelper-unilife.vercel.app/) |
+| [Study Timer](https://github.com/HastiKabiri/study-timer) | Browser-based study timer with subject tracking, session history, and activity charts. | [↗ Launch](https://study-timer-gray.vercel.app/) |
+
+<!--
+UNPUBLISHED PROJECTS — Pending Deployment
+
+- DayFlow
+- DevOps Micro Internship with Agentic AI — My Journey
+- DevOps Micro-Internship — Interview Q&A
+- DMI Portfolio Website
+- JM Hockey Academy
+- Snake-python
+- To-Do App
+- UniLife AI Helper
+- University Coursework
+
+TODO: Add live deployment URLs when available. Preserve this list during future README updates.
+-->
+
 ---
 <br><br>
 
