@@ -51,22 +51,17 @@ SYSTEM ONLINE
 ### `02` — Developer Profile
 
 
-developer:
-  name: Hasti Kabiri
-  education: BSc Software Engineering
-  university: Asia Pacific University
+  interests:  
+    - Artificial Intelligence  
+    - Machine Learning  
+    - Computer Vision  
+    - Software Architecture  
+    - Cloud Computing  
 
-  interests:
-    - Artificial Intelligence
-    - Machine Learning
-    - Computer Vision
-    - Software Architecture
-    - Cloud Computing
+  mindset: Build. Break. Understand. Improve.  
+  status: Always learning  
 
-  mindset: Build. Break. Understand. Improve.
-  status: Always learning
 
----
 ---
 <br><br>
 
