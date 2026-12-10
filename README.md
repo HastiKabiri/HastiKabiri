@@ -22,7 +22,7 @@
 <tr>
 <td width="70%">
 
-Hey there! I'm **Hasti**, a Software Engineering student at
+I'm **Hasti**, a Software Engineering student at
 <a href="https://www.apu.edu.my/">Asia Pacific University</a>.
 
 I enjoy turning ideas into functional projects, experimenting
