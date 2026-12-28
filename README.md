@@ -48,21 +48,9 @@ SYSTEM ONLINE
 </tr>
 </table>
 
-### `02` — Developer Profile
 
 
-  interests:  
-    - Artificial Intelligence  
-    - Machine Learning  
-    - Computer Vision  
-    - Software Architecture  
-    - Cloud Computing  
-
-  mindset: Build. Break. Understand. Improve.  
-  status: Always learning  
-
-
-### `03` — Live Projects
+### `02` — Live Projects
 
 | Project | Description | Live Demo |
 | --- | --- | --- |
